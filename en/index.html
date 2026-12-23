@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NBJ Sistemas · Custom software, modernization and automation</title>
+<meta name="description" content="NBJ Sistemas: custom software development, legacy system modernization, automation with artificial intelligence and ERP support.">
+<style>
+  :root{
+    --bg:#0b1220; --bg2:#111a2d; --line:#22304d; --text:#e6ecf7; --muted:#93a1bd;
+    --accent:#2dd4bf; --accent2:#60a5fa;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:radial-gradient(700px 380px at 85% 160px,rgba(45,212,191,.12),transparent 70%),radial-gradient(600px 340px at 5% 620px,rgba(96,165,250,.09),transparent 70%),var(--bg);background-repeat:no-repeat;color:var(--text);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+  .mono{font-family:"Cascadia Code",Consolas,"SFMono-Regular",Menlo,monospace}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 28px}
+  header{position:sticky;top:0;z-index:5;background:rgba(11,18,32,.88);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar{display:flex;justify-content:space-between;align-items:center;height:68px}
+  .logo{display:flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:700;font-size:19px;letter-spacing:.3px}
+  .logo i{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:8px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#06101f;font-style:normal;font-size:14px}
+  nav a{color:var(--muted);text-decoration:none;margin-left:26px;font-size:15px}
+  nav a:hover{color:var(--accent)}
+  .cta{background:var(--accent);color:#06201c!important;padding:9px 18px;border-radius:8px;font-weight:600}
+  .hero{padding:110px 28px 90px;position:relative}
+  
+  .kicker{color:var(--accent);font-size:14px;margin-bottom:20px}
+  h1{font-size:clamp(38px,6vw,66px);line-height:1.05;letter-spacing:-1.5px;max-width:820px}
+  h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p{color:var(--muted);font-size:20px;max-width:640px;margin-top:24px}
+  .actions{margin-top:36px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-block;padding:14px 26px;border-radius:10px;text-decoration:none;font-weight:600;font-size:16px}
+  .btn.primary{background:var(--accent);color:#06201c}
+  .btn.ghost{border:1px solid var(--line);color:var(--text)}
+  .btn:hover{filter:brightness(1.1)}
+  section{padding:90px 0;border-top:1px solid var(--line)}
+  .label{color:var(--accent);font-size:13px;letter-spacing:2px;text-transform:uppercase;margin-bottom:12px}
+  h2{font-size:clamp(28px,4vw,40px);letter-spacing:-.5px;margin-bottom:14px}
+  .intro{color:var(--muted);max-width:640px;margin-bottom:44px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+  .card{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:28px;transition:border-color .2s,transform .2s}
+  .card:hover{border-color:var(--accent);transform:translateY(-2px)}
+  .num{color:var(--accent);font-size:13px;margin-bottom:16px}
+  .card h3{font-size:19px;margin-bottom:10px}
+  .card p{color:var(--muted);font-size:15.5px}
+  .case{display:grid;grid-template-columns:1fr 1.3fr;gap:30px;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:32px;margin-bottom:18px}
+  .case .stack{color:var(--accent2);font-size:13px;margin-top:10px}
+  .case h3{font-size:21px}
+  .case ul{list-style:none;color:var(--muted)}
+  .case li{padding-left:22px;position:relative;margin-bottom:8px}
+  .case li:before{content:"›";position:absolute;left:4px;color:var(--accent)}
+  .steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px}
+  .step{border-top:2px solid var(--accent);padding-top:18px}
+  .step:before{counter-increment:s;content:"0" counter(s);font-family:Consolas,monospace;color:var(--accent);font-size:14px}
+  .step h3{font-size:18px;margin:8px 0 6px}
+  .step p{color:var(--muted);font-size:15px}
+  .contact{text-align:center;background:linear-gradient(180deg,var(--bg),var(--bg2))}
+  .contact .intro{margin:0 auto 34px}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:14px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+  @media (max-width:800px){nav a:not(.cta){display:none}.case{grid-template-columns:1fr}.hero{padding:70px 28px 60px}}
+  #visitas b{color:var(--accent);font-weight:700;font-variant-numeric:tabular-nums}
+</style>
+<link rel="canonical" href="https://nbjsistemas.com.br/en/">
+<link rel="alternate" hreflang="pt-BR" href="https://nbjsistemas.com.br/">
+<link rel="alternate" hreflang="en" href="https://nbjsistemas.com.br/en/">
+<link rel="alternate" hreflang="es" href="https://nbjsistemas.com.br/es/">
+<link rel="alternate" hreflang="x-default" href="https://nbjsistemas.com.br/">
+<style>
+.langbar{font:600 13px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#111a2d;color:#e6ecf7}
+.langbar ul{list-style:none;margin:0 auto;padding:5px 20px;max-width:1120px;display:flex;justify-content:flex-end;flex-wrap:wrap;gap:4px}
+.langbar li{margin:0;padding:0}
+.langbar a{display:inline-block;padding:7px 11px;border-radius:999px;color:inherit;text-decoration:none;opacity:.88}
+.langbar a:hover,.langbar a:focus-visible{opacity:1;text-decoration:underline}
+.langbar a[aria-current]{background:#2dd4bf;color:#0b1220;opacity:1;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="langbar" role="navigation" aria-label="Language"><ul><li><a href="/" hreflang="pt-BR" lang="pt-BR">Português</a></li><li><a href="/en/" hreflang="en" lang="en" aria-current="page">English</a></li><li><a href="/es/" hreflang="es" lang="es">Español</a></li></ul></div>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#"><i class="mono">NBJ</i> NBJ Sistemas</a>
+    <nav>
+      <a href="#servicos">Services</a>
+      <a href="#casos">Cases</a>
+      <a href="#como">How we work</a>
+      <a class="cta" href="#contato">Contact us</a>
+    </nav>
+  </div>
+</header>
+
+<div class="wrap hero">
+  <p class="kicker mono">// software that grows with your business</p>
+  <h1>From legacy systems to <span>AI automation</span>, without stopping your operation.</h1>
+  <p>NBJ Sistemas builds custom software, modernizes old systems and automates processes for companies that need reliable technology every day.</p>
+  <div class="actions">
+    <a class="btn primary" href="#contato">Request a quote</a>
+    <a class="btn ghost" href="#casos">See cases</a>
+  </div>
+</div>
+
+<section id="servicos">
+  <div class="wrap">
+    <p class="label">Services</p>
+    <h2>What we do</h2>
+    <p class="intro">Four areas, one goal: systems that work and that your team can actually use.</p>
+    <div class="grid">
+      <div class="card"><p class="num mono">01</p><h3>Custom software</h3><p>Web applications for sales, inventory, finance and internal processes, built around how your company works.</p></div>
+      <div class="card"><p class="num mono">02</p><h3>Legacy modernization</h3><p>Migrating old systems, such as those built in Clipper, to modern web platforms while keeping your data and business rules.</p></div>
+      <div class="card"><p class="num mono">03</p><h3>AI automation</h3><p>Automatic reading of PDF documents, agents that answer and organize information, and integrations that remove manual data entry.</p></div>
+      <div class="card"><p class="num mono">04</p><h3>Support and integration</h3><p>Support for ERPs, e-commerce, system integrations and Brazilian electronic tax documents.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="casos">
+  <div class="wrap">
+    <p class="label">Cases</p>
+    <h2>Delivered projects</h2>
+    <p class="intro">Examples of the kind of problems we solve.</p>
+    <div class="case">
+      <div><h3>A Clipper ERP becomes a web application</h3><p class="stack mono">Java 21 · Spring Boot 3 · PostgreSQL</p></div>
+      <ul><li>A legacy management system rebuilt to run in the browser.</li><li>Business rules and historical data preserved in the migration.</li><li>A modern foundation to keep improving the system safely.</li></ul>
+    </div>
+    <div class="case">
+      <div><h3>A complete point of sale</h3><p class="stack mono">React · Node.js</p></div>
+      <ul><li>Access control by user role.</li><li>Inventory, PDF receipts and a sales dashboard with charts.</li><li>WhatsApp integration to talk to customers.</li></ul>
+    </div>
+    <div class="case">
+      <div><h3>PDF orders straight into the ERP</h3><p class="stack mono">AI for documents · ERP integration</p></div>
+      <ul><li>Batch reading of PDF purchase orders, even without a fixed layout.</li><li>Files generated ready to import into the ERP.</li><li>No more typing orders by hand.</li></ul>
+    </div>
+  </div>
+</section>
+
+<section id="como">
+  <div class="wrap">
+    <p class="label">How we work</p>
+    <h2>From the problem to a system in production</h2>
+    <p class="intro">A simple process, with deliveries you can follow.</p>
+    <div class="steps">
+      <div class="step"><h3>Understand</h3><p>We talk about the problem, the routine and what needs to change.</p></div>
+      <div class="step"><h3>Propose</h3><p>You get the scope, timeline and cost before we start.</p></div>
+      <div class="step"><h3>Build</h3><p>Delivery in short stages, tested and shown at every cycle.</p></div>
+      <div class="step"><h3>Support</h3><p>Rollout, training and support after delivery.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="wrap">
+    <p class="label">Contact</p>
+    <h2>Have a problem that software could solve?</h2>
+    <p class="intro">Tell us what you need. We'll reply with a clear proposal.</p>
+    <a class="btn primary" href="mailto:nbjsistemas@gmail.com?subject=Quote%20request%20NBJ%20Sistemas">nbjsistemas@gmail.com</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© <span id="y"></span> NBJ Sistemas</span><span class="mono">nbjsistemas.com.br<span id="visitas" hidden> · <b></b> <i style="font-style:normal">visits</i></span></span></div>
+</footer>
+<script>document.getElementById('y').textContent=new Date().getFullYear();</script>
+<script>
+/* Contador de visitantes (abacus.jasoncameron.dev, gratuito e sem conta). Conta uma visita por sessão do navegador. */
+(function(){
+  var el=document.getElementById('visitas'); if(!el||!window.fetch) return;
+  var url='https://abacus.jasoncameron.dev/', ns='nilsondj-sites', key='nbjsistemas.com.br', flag='visita-contada-'+key, seen=false;
+  try{seen=sessionStorage.getItem(flag)==='1';}catch(e){}
+  fetch(url+(seen?'get/':'hit/')+ns+'/'+key).then(function(r){if(!r.ok) throw r.status; return r.json();}).then(function(d){
+    if(typeof d.value!=='number') return;
+    try{sessionStorage.setItem(flag,'1');}catch(e){}
+    el.querySelector('b').textContent=d.value.toLocaleString('en-US');
+    el.querySelector('i').textContent=d.value===1?'visit':'visits';
+    el.hidden=false;
+  }).catch(function(){});
+})();
+</script>
+</body>
+</html>
